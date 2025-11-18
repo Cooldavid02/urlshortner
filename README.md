@@ -53,7 +53,6 @@ CREATE TABLE urls (
 
 ![App Screenshot](https://i.postimg.cc/dQpbgQ8R/Quick-Short-URL.png)
 
-*Replace with your actual screenshot URL*
 
 ---
 
